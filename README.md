@@ -1,3 +1,5 @@
+> **Archived:** The live site/application for this repository was taken offline on 12/28/2026. This repository is kept read-only for reference.
+
 # Dr. Howard Murad — Website Migration
 
 End‑to‑end migration of the Dr. Howard Murad marketing site from a legacy WordPress/Uncode theme to a modern headless architecture. I designed and implemented the entire frontend, data layer, and deployment.
